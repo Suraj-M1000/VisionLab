@@ -162,7 +162,7 @@ Follow these steps to run VisionLab on your local machine.
 ### 1. Clone the repository
 
 ```bash
-git clone <MY_GITHUB_REPOSITORY_URL>
+git clone https://github.com/Suraj-M1000/VisionLab.git
 ```
 
 Navigate into the project directory:
